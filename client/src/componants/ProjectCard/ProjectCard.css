@@ -1,0 +1,96 @@
+.projects-stack {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 100px;
+ 
+}
+
+.project-card {
+  width: 100%;
+  background: white;
+  border: 1px solid #e4edf5;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(20, 50, 80, 0.1);
+
+  margin-top: 30px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 40px;
+
+}
+
+
+/* -------------------------------- */
+.project-image {
+  width: 75px;
+  height: 75px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+/* ---------------------------- */
+
+.project-content h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  color: #162536;
+}
+
+.project-content p {
+  margin: 0 0 30px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #718096;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-tech span {
+  padding: 5px 10px;
+  background: #f2f7fc;
+  border-radius: 5px;
+  font-size: 14px;
+  color: #52708b;
+}
+
+/* ------------------ */
+ 
+
+.project-links {
+  width: 100%;
+  border-top: 1px solid #c7ccd2;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+ 
+}
+
+.project-links a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #4675ae;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+.project-links a:hover {
+  color: #0077ff;
+}

@@ -1,0 +1,31 @@
+.navbar {
+    width: 100vw;
+    position: fixed;
+    z-index: 100;
+}
+
+.navcont {
+    display: flex;
+    background-color:  #071521;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 5%;
+    padding: 10px 30px;
+
+}
+
+.navcont ul {
+    display: flex;
+    gap: 30px;
+}
+
+.navcont li {
+    list-style: none;
+    text-decoration: none;
+
+}
+
+.navcont a {
+    text-decoration: none;
+    color: wheat;
+}

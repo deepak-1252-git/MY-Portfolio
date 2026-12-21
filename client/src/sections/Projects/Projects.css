@@ -1,0 +1,12 @@
+.projects-section {
+  min-height: 420px;
+  padding: 100px 8%;
+
+  background: #fcfdfd;
+  color: rgb(3, 3, 3);
+}
+
+.projects-heading h1 {
+  margin: 0 0 8px;
+  color: #142231;
+}

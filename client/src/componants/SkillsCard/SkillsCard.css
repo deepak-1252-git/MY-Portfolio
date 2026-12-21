@@ -1,0 +1,42 @@
+.skills-stack {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    
+}
+
+.skills-card {
+    margin-top: 30px;
+    min-height: 300px;
+    padding: 30px;
+    border: 1px solid rgba(222, 208, 208, 0.466);
+    border-radius: 5%;
+    background: rgba(243, 241, 238, 0.491);
+}
+
+.skills-icon-container {
+    background: rgba(135, 207, 235, 0.416);
+    border-radius: 20%;
+    max-width: 40px;
+    max-height: 40px;
+    padding: 5px;
+}
+
+.skills-card h1{
+    margin: 30px 0;
+}
+
+.skills-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-tech span {
+    padding: 10px 14px;
+    background: #f2f7fc;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #52708b;
+}

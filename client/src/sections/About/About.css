@@ -1,0 +1,141 @@
+.about-Section {
+  min-height: 420px;
+  padding: 140px 8%;
+
+  background: #fcfdfd;
+  color: rgb(3, 3, 3);
+}
+
+/* ------------------------ */
+.about-bio {
+  display: flex;
+  gap: 6%;
+}
+
+.about-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-img-shap {
+  width: 250px;
+  height: 280px;
+
+  border: 1px solid rgba(95, 89, 89, 0.29);
+
+  border-radius: 15%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-img-shap img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 15%;
+
+}
+
+.about-description {
+  display: flex;
+  flex-direction: column;
+  row-gap: 30px;
+  line-height: 1.5;
+}
+
+.about-description p {
+  font-size: 20px;
+  color: rgb(77, 69, 69);
+}
+
+/* ---------------------------- */
+.about-contactInfo {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  column-gap: 80px;
+  row-gap: 50px;
+
+  padding-top: 60px;
+
+  background: #ffffff;
+}
+
+/* ----------------------------- */
+
+.about-education-container {
+  padding-top: 60px;
+}
+
+.about-education-heading {
+  display: flex;
+  gap: 30px;
+}
+
+.about-icon {
+  width: 40px;
+  height: 40px;
+
+  color: rgb(88, 88, 109);
+}
+
+.about-education-detail {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: rgba(2, 171, 255, 0.123);
+  border-radius: 10px;
+  margin-top: 30px;
+  padding: 30px;
+  row-gap: 30px;
+}
+
+.about-education-detail h3 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.about-education-detail span,
+p {
+  color: rgb(73, 94, 100);
+}
+
+/* ------------------------------------ */
+
+.about-card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 30px;
+}
+
+.about-whatido-card{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  row-gap: 25px;
+}
+
+.icon-container{
+  background: rgba(135, 207, 235, 0.416);
+  border-radius: 20%;
+}
+
+.card-icon{
+  width: 40px;
+  height: 40px;
+  margin: 5px;
+} 
+
+.about-whatido-card p{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 10px;
+  font-size: 17px;
+}

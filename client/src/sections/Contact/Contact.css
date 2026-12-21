@@ -1,0 +1,13 @@
+.contact-section{
+  min-height: 420px;
+  padding: 100px 8%;
+
+  background: #fcfdfd;
+  color: rgb(3, 3, 3);
+}
+
+.contact-container{
+    display: grid;
+    grid-template-columns: 35% 1fr;
+    padding-top: 100px;
+}

@@ -1,0 +1,17 @@
+.footercont{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #071521;
+    color: wheat;
+    padding: 10px 20px;
+}
+
+.footercont ul{
+    display: flex;
+    gap: 30px;
+} 
+
+.footercont li{
+    list-style: none;
+}

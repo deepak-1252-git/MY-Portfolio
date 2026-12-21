@@ -1,0 +1,36 @@
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.info-icon {
+    width: 25px;
+    height: 25px;
+
+    flex-shrink: 0;
+
+    color: #28506d;
+    stroke-width: 2.5;
+}
+
+.info-item h4,
+p {
+    margin: 0 0 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #1d2939;
+}
+
+.info-link {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.info-item:hover h4,
+.info-item:hover p, 
+.info-item:hover .info-icon {
+    color: #007ad1;
+}
