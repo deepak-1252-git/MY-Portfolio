@@ -33,7 +33,7 @@ const Hero = () => {
 
             <div className="hero-image">
                 <div className="image-circle">
-                    <img src="src\assets\ba.jfif" alt="me" />
+                    <img src="src\assets\image.png" alt="me" />
                 </div>
             </div>
         </section>

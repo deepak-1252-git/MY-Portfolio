@@ -13,7 +13,7 @@ const About = () => {
         <div className="about-img">
           <div className="about-img-shap">
 
-            <img src="/src/assets/ba.jfif" alt="me" />
+            <img src="/src/assets/image.png" alt="me" />
 
           </div>
         </div>
